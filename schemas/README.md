@@ -6,7 +6,7 @@ CSV en UTF-8 con encabezado, coma como separador y punto decimal. Fechas ISO 860
 
 | Campos | Convención |
 |---|---|
-| resource_id, version | Clave conjunta única. Conservar el identificador entre revisiones, por ejemplo DEV-PR-017 y 2.0 |
+| resource_id, version | Clave conjunta única. Conservar el identificador entre revisiones, por ejemplo DELVAC-PR-001 y 2.0 |
 | title, creator | Título completo y autoría o entidad responsable |
 | origin | real, synthetic o experimental |
 | kind | document, structured o timeseries |
@@ -21,6 +21,10 @@ CSV en UTF-8 con encabezado, coma como separador y punto decimal. Fechas ISO 860
 | review_status | pending, verified o excluded |
 
 Una referencia sin archivo puede conservar su huella en blanco. Incorporar al paquete únicamente archivos con redistribución confirmada y condiciones cumplidas. Usar el mismo vocabulario de permisos para external_paid_use en el registro de aportes.
+
+## Ampliación de la etapa II
+
+organization identifica al emisor del escenario. scope distingue national y company. jurisdiction indica el contexto CR y simulation separa los recursos ficticios. path se completa para archivos locales. access_check admite pdf_opened, listing_only y local_checked. La revisión técnica permanece pendiente hasta validación independiente. La inclusión de documentos propios en el paquete de trabajo no implica autorización para redistribuirlos. Se registra parent_id como código@versión.
 
 ## Estudios posteriores
 

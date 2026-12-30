@@ -15,6 +15,6 @@
 
 Las versiones son metas de desarrollo. Las etiquetas de Git se asignarán en el repositorio al aprobar cada entrega.
 
-## Siguiente decisión
+## Próxima etapa
 
-Al iniciar 0.2.0, seleccionar una muestra de informes anuales, eventos y normativa. Completar una fila del inventario por versión documental. Aceptar primero las referencias verificadas y evaluar por separado la posibilidad de distribuir los archivos.
+La entrega 0.5.0 reúne las metas de la etapa II. Queda pendiente comprobar el contenido de cinco enlaces externos y revisar las condiciones de las fuentes antes de usarlas. En 0.6.0 generar registros a partir del inventario de DELVAC, conservando las relaciones y totales descritos en la [guía](docs/DELVAC.md).

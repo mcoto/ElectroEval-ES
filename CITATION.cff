@@ -4,7 +4,7 @@ title: "ElectroEval-ES: Banco de evaluación en español para modelos fundaciona
 authors:
   - family-names: "Coto Jiménez"
     given-names: "Marvin"
-version: "0.1.0"
+version: "0.5.0"
 keywords:
   - ingeniería eléctrica
   - modelos fundacionales

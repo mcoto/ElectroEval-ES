@@ -1,6 +1,6 @@
 # Estado de las licencias
 
-En la versión 0.1.0 las condiciones de licenciamiento general están pendientes de definición. Este aviso no otorga una licencia de distribución, adaptación o uso comercial.
+En la versión 0.5.0 las condiciones de licenciamiento general están pendientes de definición. Este aviso no otorga una licencia de distribución, adaptación o uso comercial.
 
 | Componente | Tratamiento previsto |
 |---|---|

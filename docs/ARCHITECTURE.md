@@ -29,6 +29,6 @@ flowchart TD
 
 ## Ejemplo de trazabilidad
 
-Una modificación de DEV-PR-017 conserva el código del procedimiento, incrementa su versión y registra el cambio. Las evidencias del estudio anterior siguen apuntando a la versión original. Si una nueva redacción modifica la respuesta correcta, se revisan las referencias afectadas antes de comparar los métodos.
+Una modificación de DELVAC-PR-001 conserva el código del procedimiento, incrementa su versión y registra el cambio. Las evidencias del estudio anterior siguen apuntando a la versión original. Si una nueva redacción modifica la respuesta correcta, se revisan las referencias afectadas antes de comparar los métodos.
 
 Los directorios de trabajo local y los resultados reservados permanecen fuera de los paquetes de distribución. Antes de compartir una versión, comprobar el inventario real de archivos incluidos.

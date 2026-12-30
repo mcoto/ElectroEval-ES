@@ -6,8 +6,13 @@
 
 [Metodología](METHODOLOGY.md) · [Origen](PROJECT_ORIGIN.md) · [Fuentes](DATA_SOURCES.md) · [Arquitectura](docs/ARCHITECTURE.md) · [Hoja de ruta](ROADMAP.md)
 
-**0.1.0 · Etapa I · Diseño del banco**  
-Este paquete contiene el protocolo, la estructura y los formatos iniciales. El catálogo identifica fuentes candidatas. El corpus, los datos y los cuadernos ejecutables se incorporarán por etapas. La primera versión estable del banco se diseñará sin preguntas de evaluación.
+**0.5.0 · Etapa II · Banco documental**
+
+> La Distribuidora Eléctrica del Valle Central (DELVAC) es una empresa ficticia, sin relación con ninguna empresa del sector eléctrico. Se crea exclusivamente con fines didácticos y de investigación.
+
+[Perfil y reglas de simulación](docs/DELVAC.md) · [12 documentos de DELVAC](corpus/synthetic/README.md) · [10 variantes](corpus/experimental/README.md) · [21 referencias externas](corpus/real/README.md)
+
+El paquete incluye los documentos simulados en Markdown y un [compendio en PDF](docs/DELVAC.pdf). Las fuentes oficiales se catalogan por enlace. El banco se entrega sin preguntas ni respuestas de evaluación. Los generadores y cuadernos se desarrollarán en etapas posteriores.
 
 ## Origen y propósito
 
