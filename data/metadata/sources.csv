@@ -1,0 +1,4 @@
+source_id,organization,collection,url,status
+S001,ICE-DOCSE,Informes anuales,https://apps.grupoice.com/CenceWeb/CenceDescargaArchivos.jsf?init=true&categoria=3&codigoTipoArchivo=3008,candidate
+S002,ICE-DOCSE,Eventos del SEN,https://apps.grupoice.com/CenceWeb/CenceDescargaArchivos.jsf?categoria=3&codigoTipoArchivo=3011&init=true,candidate
+S003,ARESEP,Normativa eléctrica,https://aresep.go.cr/electricidad/normativa/,candidate

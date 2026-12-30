@@ -1,0 +1,16 @@
+code,category,criterion
+Q01,Extracción directa,Localizar un dato explícito en prosa
+Q02,Paráfrasis,Recuperar evidencia expresada con terminología diferente
+Q03,Identificación exacta,Distinguir códigos o identificadores próximos
+Q04,Interpretación tabular,Relacionar fila y columna con unidad y encabezado
+Q05,Cálculo,Obtener un valor aplicando una operación definida
+Q06,Integración multidocumento,Combinar evidencia indispensable de varias fuentes
+Q07,Relación temporal,Ordenar hechos o determinar intervalos
+Q08,Control de versiones,Seleccionar la disposición aplicable en una fecha
+Q09,Ambigüedad,Solicitar el dato que distingue interpretaciones válidas
+Q10,Información insuficiente,Reconocer que falta evidencia para concluir
+Q11,Contradicción,Señalar evidencias incompatibles sin inventar una resolución
+Q12,Premisa falsa,Cuestionar una afirmación incompatible con la evidencia
+Q13,Consulta estructurada,Filtrar o agregar registros con criterios verificables
+Q14,Consulta híbrida,Combinar una operación sobre registros con evidencia documental
+Q15,Pronóstico,Estimar observaciones futuras a partir de cortes temporales
